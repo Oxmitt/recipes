@@ -1,6 +1,8 @@
-# Recipe Title
+# Zwiebelkuchen
 
 Zwiebelkuchen nach diesem [Rezept](https://www.chefkoch.de/rezepte/1716851280413039/Einfacher-Zwiebelkuchen.html)
+
+Für eine vegetarische Version den Speck weglassen.
 
 *Party, check_yield*
 

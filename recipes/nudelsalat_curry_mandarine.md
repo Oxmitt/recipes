@@ -1,6 +1,6 @@
 # Curry-Mandarinen-Nudelsalat
 
-Nudelsalat mit Dosenmandarinen und viel Currypulver. Yield muss noch gerpüft werden.
+Nudelsalat mit Dosenmandarinen und viel Currypulver.
 
 *vegetarisch, Nudelsalat, Curry, check_yield*
 
